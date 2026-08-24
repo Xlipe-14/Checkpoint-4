@@ -42,6 +42,3 @@ requisições por segundo em um slider e visualizar o tempo de resposta
 previsto, o gráfico com a região crítica e a assíntota, e alertas quando a
 carga se aproxima da região crítica ou excede o SLA de referência.
 
-## Link da aplicação publicada (opcional)
-
-*(preencher aqui, se o grupo optar por publicar no Streamlit Community Cloud)*
